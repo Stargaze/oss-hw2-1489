@@ -1,3 +1,3 @@
 project: oss-hw2-1489
 owner: ryujihun
-status: main-ryujihun
+status: merged-1489 by ryujihun
